@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flex Layout</title>
+    <style>
+        body {
+            font-family: "Roboto", sans-serif;
+        }
+        .container {
+            display: flex;
+            width: 1200px;
+            margin: 0 auto;
+        }
+        .left {
+            background: blue;
+            flex-grow: 1;
+        }
+        .right {
+            background: red;
+            flex-grow: 2;
+        }
+        .left, .right {
+            padding: 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="left">
+            Left 
+        </div>
+        <div class="right">
+            Right
+        </div>
+    </div>
+</body>
+</html>

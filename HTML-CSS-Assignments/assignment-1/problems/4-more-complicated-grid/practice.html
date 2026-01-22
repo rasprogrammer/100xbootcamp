@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>More-Complicated-Grid</title>
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+            font-weight: 800;
+        }
+        .container {
+            width: 1200px;
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 10px;
+        }
+        .left {
+            background: blue;
+        }
+        .right {
+            background: red;
+        }
+        .grid1 {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="left">
+            <div>
+                <div style="height: 100px; display: flex; justify-content: center; align-items: center;">
+                    <h2>Left</h2>
+                </div>
+                <div>
+                    <h3>text text text text text text text text text text text </h3>
+                </div>
+            </div>
+        </div>
+        <div class="right">
+            <div class="grid1">
+                <h2>Col 1</h2>
+                <h2>Col 2</h2>
+                <h2>Col 3</h2>
+                <h2>Col 4</h2>
+                <h2>Col 5</h2>
+                <h2>Col 6</h2>
+                <h2>Col 7</h2>
+                <h2>Col 8</h2>
+                <h2>Col 9</h2>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
