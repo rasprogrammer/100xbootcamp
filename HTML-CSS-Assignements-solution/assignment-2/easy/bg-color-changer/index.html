@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Background Color Changer</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="bgChanger">
+        <div class="container">
+            <div class="color default" code="white">Default</div>
+            <div class="color red" code="red">Red</div>
+            <div class="color green" code="green">Green</div>
+            <div class="color blue" code="blue">Blue</div>
+            <div class="color purple" code="purple">Purple</div>
+            <div class="color black" code="black">Black</div>
+            <div class="color yellow" code="yellow">Yellow</div>
+            <div class="custom">
+                <input type="color" id="customColor" code="custom" />
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const buttons = document.querySelectorAll('.color');
+        
+        buttons.forEach(element => {
+            element.addEventListener('click', (e) => {
+                const color = element.getAttribute('code');
+                document.body.style.color = color == 'black' ? 'white' : 'black';
+                document.body.style.background = color;
+            });
+        });
+
+        const customColor = document.getElementById('customColor');
+        customColor.addEventListener('input', (e) => {
+            document.body.style.background = e.target.value;
+        })
+    </script>
+
+
+
+</body>
+</html>
