@@ -1,0 +1,83 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.flex {
+    display: flex;
+}
+
+.container {
+    display: flex;
+    justify-content: space-around;
+}
+
+.container h2 {
+    font-size: 24px;
+    font-weight: 800;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    margin: 10px 0;
+}
+
+.form-group label 
+{
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.form-group input, .form-group select {
+    font-size: 16px;
+    padding: 8px;
+    margin-top: 4px;
+}
+
+.addfield {
+    font-size: 18px;
+    padding: 7px;
+
+    cursor: pointer;
+}
+
+.layout h2 {
+    text-align: center;
+}
+
+#layoutTable tr th {
+    text-align: left;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+#layoutTable tr td {
+    text-align: left;
+    margin: 2px 0;
+    padding: 4px;
+}
+
+.previewLayout {
+    border: 1px solid black;
+    padding: 20px;
+}
+
+.previewSetting {
+    display: flex;
+    gap: 4px;
+}
+
+.previewSetting span {
+    background: #b3b3b3;
+    border: 1px solid rgba(0, 0, 0, 0.603);
+    padding: 5px 10px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.previewSetting span:hover {
+    background: #8b8b8b;
+}
