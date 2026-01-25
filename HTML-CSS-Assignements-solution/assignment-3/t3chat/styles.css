@@ -1,0 +1,382 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    box-sizing: border-box;
+}
+
+body {
+    background: black;
+    color: white;
+}
+
+.flex {
+    display: flex;
+}
+
+.my-3 {
+    margin: 12px 0;
+}
+
+.bg-primary {
+    background:rgb(151, 0, 58)!important;
+}
+
+.bg-black {
+    background: black!important;
+}
+
+.container {
+    max-width: 1120px;
+    width: 1120px;
+    margin: 0 auto;
+    padding: 30px 10px;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar-logo {
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.navbar-logo svg {
+    color: rgb(151, 0, 58);
+    box-shadow: 0px 0px 20px 0px rgb(195 32 94);
+    font-size: 2rem;
+}
+
+.navbar-logo span {
+    font-weight: 600;
+}
+
+.navbar-menu {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.navbar-menu a {
+    font-size: 1rem;
+    color: white;
+    text-decoration: none;
+}
+
+.navbar-action {
+    font-size: 1rem;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    margin-left: 1rem;
+    background: rgb(151, 0, 58);
+    color: white;
+}
+
+.hero {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.hero-badge {
+    font-size: 0.8rem;
+    border: 1px solid white;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+.hero-title {
+    font-size: 3rem;
+    padding: 1rem;
+}
+
+.hero-description {
+    font-size: 1rem;
+    padding: 1rem;
+}
+
+.hero-actions button {
+    font-size: 0.9rem;
+    font-weight: 600;
+    padding: 14px 40px;
+    border-radius: 8px;
+    background: #fff2;
+    border: 1px solid #fff5;
+    color: white;
+    cursor: pointer;
+}
+
+.hero-note {
+    padding: 1rem;
+}
+
+.app-preview {
+    margin: 3rem 0;
+}
+
+.app-preview img {
+    border: 10px solid #fff2;
+    border-radius: 5px;
+}
+
+.features, .pricing, .testimonials {
+    margin: 5rem 0;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+
+.feature-badge, 
+.pricing-badge,
+.testimonials-badge
+{
+    background: rgb(151, 0, 58);
+    padding: 0.3rem 1.5rem;
+    border: none;
+    border-radius: 8px;
+}
+
+.feature-title, 
+.pricing-title,
+.testimonials-title
+{
+    font-size: 3rem;
+}
+
+.feature-subtitle, 
+.pricing-subtitle,
+.testimonials-subtitle
+{
+    padding: 0.5rem;
+    font-size: 1rem;
+}
+
+.feature-cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 1rem;
+    margin-top: 3rem;
+}
+
+.feature-card {
+    background: #fff2;
+    padding: 2rem;
+    border: 1px solid #fff5;
+    border-radius: 8px;
+}
+
+.feature-card-image {
+    padding: 5rem;
+}
+
+.feature-card-image svg {
+    font-size: 3rem;
+    box-shadow: 0 0 90px 20px rgb(151, 0, 58);
+}
+
+.feature-card-title {
+    font-size: 1.2rem;
+    font-weight: 600;
+    padding: 1rem 0;
+}
+
+.feature-card-description {
+    font-size: 0.9rem;
+    padding: 1rem;
+}
+
+.pricing {
+
+}
+
+.pricing-plans {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 1rem;
+    margin-top: 3rem;
+    text-align: left;
+    color: gray;
+}
+
+.pricing-plan {
+    padding: 1rem;
+    border-radius: none;
+    border-radius: 1rem;
+}
+
+.pricing-plan-name {
+    font-size: 1.2rem;
+}
+
+.pricing-plan-price {
+    font-size: 3rem;
+    padding: 0.5rem 0;
+}
+
+.pricing-plan-price span {
+    font-size: 1rem;
+}
+
+.pricing-plan-description {
+    padding: 1rem 0;
+}
+
+.pricing-plan-features > li{
+    list-style: none;
+    line-height: 2rem;
+}
+
+.pricing-plan-action {
+    background: rgb(151, 0, 58);
+    color: white;
+    padding: 1rem 6rem;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin: 1rem auto;
+}
+
+.testimonials-slider {
+    margin: 5rem 0;
+}
+
+.testimonial {
+    padding: 1rem;
+}
+
+.testimonial-rating {
+    font-size: 3rem;
+}
+
+.testimonial-quote {
+    font-size: 1.5rem;
+    padding: 1rem 8rem;
+    line-height: 2rem;
+}
+
+.testimonial-highlight {
+    font-size: 1.2rem;
+    background: #fff2;
+    padding: 1rem 2rem;
+    border-radius: 1rem;
+    border: 1px solid #fff5;
+}
+
+.testimonial-author {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 5rem;
+}
+
+.testimonial-avatar {
+    font-size: 1rem;
+    background: rgb(151, 0, 58);
+    padding: 1rem;
+    border-radius: 100%;
+}
+
+.testimonial-info {
+    text-align: left;
+    margin-left: 1rem;
+}
+
+
+.cta {
+    padding: 8rem 0;
+    background: radial-gradient(#300505, transparent);
+}
+
+.cta-title {
+    max-width: 400px;
+    text-align: center;
+    margin: 0 auto;
+    font-size: 2rem;
+    font-weight: 600;
+}
+
+.cta-subtitle {
+    text-align: center;
+    padding: 2rem 0;
+}
+
+.cta-button {
+    margin: 0 auto;
+    font-size: 1rem;
+    padding: 1rem 2rem;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.feedback {
+    /* background: darkblue; */
+    padding: 8rem 2rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.feedback-form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+    margin: 1rem 0;
+}
+
+label {
+    font-size: 0.9rem;
+}
+
+input, textarea {
+    font-size: 0.9rem;
+    padding: 0.5rem;
+    background: #fff2;
+    border: 1px solid #ffffff50;
+    border-radius: 5px;
+    margin-top: 0.3rem;
+    
+}
+
+.feedback-title {
+    font-size: 2.5rem;
+}
+
+.feedback-description {
+    font-size: 1rem;
+    padding: 1rem 0;
+    line-height: 1.5rem;
+}
+
+.feedback-form-submit {
+    font-size: 1rem;
+    font-weight: 600;
+    padding: 0.8rem;
+    background: rgb(151, 0, 58);
+    border: none;
+    border-radius: 5px;
+    color: white;
+    cursor: pointer;
+}
+
+.footer-content {
+    padding: 3rem;
+    background: #fff2;
+    border-radius: 5px;
+    text-align: center;
+}
+
+.footer-branch {
+    padding: 0.3rem;
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+.footer-copyright {
+    font-size: 0.9rem;
+}
