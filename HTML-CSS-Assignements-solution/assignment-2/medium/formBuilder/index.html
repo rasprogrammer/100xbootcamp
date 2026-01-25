@@ -12,10 +12,11 @@
             <h2>Form Builder</h2>
             <!-- form -->
             <div class="form-group">
+                <input type="text" id="fieldid" value="44" hidden>
                 <label for="fieldtype">Select Field Type</label>
                 <select name="fieldtype" id="fieldtype" class="fieldtype">
                     <option value="text">Text</option>
-                    <option value="dropdown">Dropdown</option>
+                    <!-- <option value="dropdown">Dropdown</option> -->
                     <option value="number">Number</option>
                     <option value="date">Date</option>
                 </select>
@@ -35,67 +36,25 @@
                     <tr>
                         <th>Label</th>
                         <th>Type</th>
+                        <th>Placeholder</th>
                         <th>Action</th>
                     </tr>
                 </thead>
                 <tbody>
-                    <tr>
-                        <td>Name</td>
-                        <td>Text</td>
-                        <td>Edit | Delete</td>
-                    </tr>
-                    <tr>
-                        <td>Age</td>
-                        <td>Number</td>
-                        <td>Edit | Delete</td>
-                    </tr>
-                    <tr>
-                        <td>Father's Name</td>
-                        <td>Text</td>
-                        <td>Edit | Delete</td>
-                    </tr>
-                    <tr>
-                        <td>Category</td>
-                        <td>Dropdown</td>
-                        <td>Edit | Delete</td>
-                    </tr>
                 </tbody>
             </table>
         </div>
         <div class="preview">
             <h2>Preview</h2>
             <div class="previewSetting">
-                <span id="previewButton">preview</span>
+                <span id="previewButton" class="active">preview</span>
                 <span id="codeButton">code</span>
             </div>
-            <div class="previewLayout">
-                <div class="form-group">
-                    <label for="name">Name</label>
-                    <input type="text" placeholder="Name" id="name">
-                </div>
-                <div class="form-group">
-                    <label for="age">Age</label>
-                    <input type="number" placeholder="Age" id="age">
-                </div>
-                <div class="form-group">
-                    <label for="father_name">Father's Name</label>
-                    <input type="text" placeholder="Father's Name" id="father_name">
-                </div>
-                <div class="form-group">
-                    <label for="name">Name</label>
-                    <input type="text" placeholder="Name" id="name">
-                </div>
-                <div class="form-group">
-                    <label for="category">Category</label>
-                    <select name="category" id="category">
-                        <option value="text">Song</option>
-                        <option value="dropdown">Movie</option>
-                        <option value="number">Serial</option>
-                        <option value="date">Date</option>
-                    </select>
-                </div>
+            <div class="previewLayout" id="previewLayout">                
             </div>
         </div>
     </div>
+
+    <script src="script.js"></script>
 </body>
 </html>

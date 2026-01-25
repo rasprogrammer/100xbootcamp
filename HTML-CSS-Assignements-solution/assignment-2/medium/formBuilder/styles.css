@@ -52,6 +52,7 @@ body {
     text-align: left;
     font-size: 16px;
     font-weight: 600;
+    width: 100px;
 }
 
 #layoutTable tr td {
@@ -78,6 +79,7 @@ body {
     border-radius: 5px;
 }
 
-.previewSetting span:hover {
-    background: #8b8b8b;
+.previewSetting span.active {
+    color: black;
+    background: #8b8b8b;    
 }

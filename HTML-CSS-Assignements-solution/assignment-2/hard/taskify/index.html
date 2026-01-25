@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Taskify</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"/>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <header>
+        <h2>Taskify</h2>
+        <br />
+        <hr>
+    </header>
+
+    <div class="container">
+        <div class="board">
+
+            <div class="board-column">
+                <div class="board-title">
+                    <h5>TODO</h5>
+                    <i class="fa fa-bars"></i>
+                </div>
+
+            <div class="board-body">
+                <div class="todo-list" id="listTodo"></div>
+
+                <div class="add-todo" id="addTodoInList">
+                    <span>Add New</span><span>+</span>
+                </div>
+            </div>
+            </div>
+
+            <!-- IN PROGRESS -->
+            <div class="board-column">
+            <div class="board-title">
+                <h5>In Progress</h5>
+                <i class="fa fa-bars"></i>
+            </div>
+
+            <div class="board-body">
+                <div class="todo-list" id="inProgressTodo"></div>
+
+                <div class="add-todo" id="addTodoInProgress">
+                <span>Add New</span><span>+</span>
+                </div>
+            </div>
+            </div>
+
+            <!-- UNDER REVIEW -->
+            <div class="board-column">
+            <div class="board-title">
+                <h5>Under Review</h5>
+                <i class="fa fa-bars"></i>
+            </div>
+
+            <div class="board-body">
+                <div class="todo-list" id="underReviewTodo"></div>
+
+                <div class="add-todo" id="addTodoInReview">
+                <span>Add New</span><span>+</span>
+                </div>
+            </div>
+            </div>
+
+            <!-- FINISHED -->
+            <div class="board-column">
+            <div class="board-title">
+                <h5>Finished</h5>
+                <i class="fa fa-bars"></i>
+            </div>
+
+            <div class="board-body">
+                <div class="todo-list" id="finishedTodo"></div>
+
+                <div class="add-todo" id="addTodoInFinished">
+                <span>Add New</span><span>+</span>
+                </div>
+            </div>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="add-todo-form">
+        <h2>Add Item</h2>
+        <br />
+        <hr>
+        <div class="form-group">
+            <label for="title">Title</label>
+            <input type="text" class="form-control" id="title" name="title" placeholder="Title" />
+        </div>
+        <div class="form-group">
+            <label for="description">Description</label>
+            <input type="text" class="form-control" id="description" name="description" placeholder="Description" />
+        </div>
+        <div class="form-group">
+            <button type="button">Add</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
