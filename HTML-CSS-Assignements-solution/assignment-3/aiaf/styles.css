@@ -3,4 +3,128 @@
     padding: 0;
     font-family: Arial, Helvetica, sans-serif;
     box-sizing: border-box;
+    font-size: 14px;
+}
+
+body {
+    background: #201e30;
+    color: white;
+}
+
+.flex {
+    display: flex;
+}
+
+.vertical_center {
+    display: flex;
+    align-items: center;
+}
+
+.container {
+    padding: 1rem 2rem;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+}
+
+.navbar_menu {
+    display: flex;
+    margin-left: 2rem;
+}
+
+.navbar_logo {
+    font-size: 2rem;
+    font-weight: 800;
+}
+
+.navbar_menu li {
+    list-style: none;
+}
+
+.navbar_menu li a {
+    font-size: 1rem;
+    color: white;
+    text-decoration: none;
+    padding: 0.9rem 2rem;
+    margin: 0.5rem;
+    border-radius: 3rem;
+}
+
+.navbar_menu li a.active {
+    background: #fff2;
+    border: 1px solid #fff5;
+    box-shadow: inset 0px 0px 3px black;
+}
+
+.navbar_actions {
+    display: flex;
+    gap: 1rem;
+}
+
+.navbar_actions button {
+    width: 8rem;
+    font-size: 0.9rem;
+    font-weight: 600;
+    padding: 1rem 1.5rem;
+    border: none;
+    border-radius: 2rem;
+    cursor: pointer;
+}
+
+.navbar_learn_more_button {
+    color: black;
+    background-color: white;
+}
+
+.navbar_join_us_button {
+    background: #687DB1;
+    color: white;
+}
+
+.features {
+    padding: 3rem;
+}
+
+.feature_title {
+    font-size: 3rem;
+    width: 10rem;
+    margin-left: auto;
+    margin-right: 11rem;
+}
+
+.feature_content {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 2rem;
+}
+
+.feature_left, .feature_visual {
+    margin-top: -12rem;
+}
+
+.feature_visual_image {
+    margin: 0 auto;
+    width: 30rem;
+}
+
+.feature_card {
+    padding: 2rem;
+    background: #170629;
+    border: 1px solid gray;
+    border-radius: 0.5rem;
+    width: 19rem;
+    margin: 3rem 0;
+}
+
+.card_no {
+    font-size: 2rem;
+    padding: 1rem 0;
+}
+
+.card_description {
+    font-size: 1.1rem;
+    line-height: 1.5rem;
+    padding: 1rem 0;
 }
